@@ -1,25 +1,31 @@
 # Welcome to the economic-indicators-dashboard wiki!
 
 ### Goals
-1. Provide up-to-date snapshot of San Jose's economy
+1. Elected officials, policymakers, businesses, nonprofits and community members have access to accurate, recent data on San Jose economy.
+2. Reduce OED staff time spent servicing one-off data requests. 
 
-(e.g. finish this sentence:  "As a result of publishing this data, we expect ???? to ????")
-(e.g. How would a visitor finish this sentence:  "As a result of visiting the economic indicators dashboard, I now think ???? about San Jose")
 
 ### How will progress toward goals be measured?
+1. Site traffic analytics
+2. Reduction in number of individual data requests to OED staff
+3. Use of dashboard in discussions about San Jose economy (Committee and Council meetings, public meetings, etc)
 
 ### What is the 10 second test?  
 (e.g. in 10 seconds a user should be able to identify that Unemployment is below 5%)
 
 ### Target audience
-* San Jose elected officials, policy makers and other government staff
+* San Jose elected officials, policy makers and other local government staff
 * Real estate developers, brokers and investors
+* Nonprofit organizations that make advocate on specific policy issues (urbanism, housing, business climate)
+* Journalists writing about San Jose
 * Companies looking to relocate to San Jose
 * People looking to live in San Jose
 * Current San Jose residents
 
 ### Usage Frequency
-* Quarterly
+* As needed for reports, articles, etc (infrequently)
+* Monthly Community and Economic Development Committee meetings
+* Quarterly updates 
 
 ### General Impressions hoping to convey
 * Economic strength
@@ -29,7 +35,7 @@
 ### Roles
 * Viewers
 * Users of the data (e.g. journalists, analysts, researchers)
-* Data entry
+* Data entry (back-end)
 * Developers
 * Analysts looking at visit analytics
 
