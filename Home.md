@@ -1,8 +1,7 @@
 # Welcome to the economic-indicators-dashboard wiki!
 
 ### Goals
-1. Transparency
-1. Drive business growth
+1. Provide up-to-date snapshot of San Jose's economy
 
 (e.g. finish this sentence:  "As a result of publishing this data, we expect ???? to ????")
 (e.g. How would a visitor finish this sentence:  "As a result of visiting the economic indicators dashboard, I now think ???? about San Jose")
@@ -13,13 +12,14 @@
 (e.g. in 10 seconds a user should be able to identify that Unemployment is below 5%)
 
 ### Target audience
+* San Jose elected officials, policy makers and other government staff
+* Real estate developers, brokers and investors
 * Companies looking to relocate to San Jose
 * People looking to live in San Jose
 * Current San Jose residents
-* Investors
 
 ### Usage Frequency
-* Monthly
+* Quarterly
 
 ### General Impressions hoping to convey
 * Economic strength
@@ -44,7 +44,7 @@
 
 
 ### Related Sites
-[San Jose Office of Economic Development](http://sjeconomy.com/) - Current San Jose cite done in wordpress
+[San Jose Office of Economic Development](http://sjeconomy.com/) - Current San Jose site done in wordpress
 
 ### Data Sources
 |Data  | Description |Link |Rough size|Update frequency|Access (API, manual)|
@@ -68,8 +68,8 @@ List any existing city or external systems that should be integrated with this s
 [California Center for Jobs & the Economy](http://www.centerforjobs.org/data-tool/#santa_clara)
 
 ### Time goals
-(e.g. available for demo at ??? launch, conference or presentation)
-
+* Share alpha version with Office of Economic Development staff in early April
+* Launch beta version to San Jose elected officials at April 25, 2016 Community and Economic Development Committee meeting 
 
 ### General minimum viable product (mvp) description
 
