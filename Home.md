@@ -47,9 +47,11 @@
 [San Jose Office of Economic Development](http://sjeconomy.com/) - Current San Jose cite done in wordpress
 
 ### Data Sources
+|Data  | Description |Link |Rough size|Update frequency|Access (API, manual)|
+| ------------- | ------------- |-----|----|----|----|
+|  | |||||
 
 
-### Input Formats
 
 
 ### Any Standards
