@@ -1,3 +1,5 @@
+Sample time series dataset of total jobs in the San Jose metro area on a monthly basis since January 2000
+
 Month,Total Employment,,,,,,,
 Feb-00,"1,017,400",,,,,,,
 Mar-00,"1,032,000",,,,,,,
