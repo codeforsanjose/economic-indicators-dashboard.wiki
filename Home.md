@@ -61,7 +61,9 @@ List any existing city or external systems that should be integrated with this s
 
 ### Example sites
 [Denver's economic indicators](http://www.metrodenver.org/research-reports/monthly-economic-indicators/)
+
 [San Diego's economic dashboard](http://www.sandiegobusiness.org/research/dashboard)
+
 [California Center for Jobs & the Economy](http://www.centerforjobs.org/data-tool/#santa_clara)
 
 ### Time goals
