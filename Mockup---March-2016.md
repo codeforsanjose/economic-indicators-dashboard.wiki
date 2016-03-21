@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/codeforsanjose/economic-indicators-dashboard/gh-pages/wiki-files/2016-March-Mockup.png)
