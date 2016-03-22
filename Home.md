@@ -80,5 +80,6 @@ Ideally the indicators would be populated from the [City of San Jose's open data
 
 ### General minimum viable product (mvp) description
 * Static webpage showing key numbers for current quarter and change from previous year (no interactive charts)
+* Look-and-feel is consistent with SJeconomy.com website (doesn't have to be perfect match, but passable)
 
 ### Longer term vision for site
