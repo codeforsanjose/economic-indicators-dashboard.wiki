@@ -59,7 +59,8 @@
 
 
 ### Integrations
-List any existing city or external systems that should be integrated with this site.
+(List any existing city or external systems that should be integrated with this site.)
+Ideally the indicators would be populated from the [City of San Jose's open data portal](http://data.sanjoseca.gov/home)
 
 ### Any Standards
 [ISO 37120](http://www.iso.org/iso/catalogue_detail?csnumber=62436) - Not sure how widely this is being adopted.
@@ -78,5 +79,6 @@ List any existing city or external systems that should be integrated with this s
 * Launch beta version to San Jose elected officials at April 25, 2016 Community and Economic Development Committee meeting 
 
 ### General minimum viable product (mvp) description
+* Static webpage showing key numbers for current quarter and change from previous year (no interactive charts)
 
 ### Longer term vision for site
