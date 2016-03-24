@@ -13,6 +13,9 @@
 ### What is the 10 second test?  
 (e.g. in 10 seconds a user should be able to identify that Unemployment is below 5%)
 
+### Does this replace/supplement an existing site?  If so, what are key improvements that are being sought?
+No
+
 ### Target audience
 * San Jose elected officials, policy makers and other local government staff
 * Real estate developers, brokers and investors
