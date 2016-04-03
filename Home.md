@@ -61,9 +61,14 @@ Yes, ongoing data services provided by Office of Economic Development staff.
 [San Jose Office of Economic Development](http://sjeconomy.com/) - Current San Jose site done in wordpress
 
 ### Data Sources
-|Category | Data  | Description |Link |Rough size|Update frequency|Access (API, manual)|
+|Category | Data  | Description |Link |Update frequency|Time Lag|Access (API, manual)|
 | -------|------------- | ------------- |-----|----|----|----|
-| Jobs | Unemployment Rate | Percent of San Jose's residents that are in the labor force but are not employed |||Monthly||
+| Jobs | Unemployment Rate | Percent of San Jose's residents that are in the labor force but are not employed |TBD|Monthly|1-2 Months|TBD|
+| Jobs | Number of Jobs | Number of jobs in the City of San Jose | TBD | Every 3 mo | 9 months | Manual |
+| Jobs | Number of Tech Jobs | Number of jobs in industries classified as "tech" | TBD | Every 3 mo | 9 months | Manual | 
+| Real Estate | Citywide Office Vacancy |
+| Real Estate | Citywide R&D Vacancy |
+| Real Estate | Commercial construction |
 
 
 ### Integrations
