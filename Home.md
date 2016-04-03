@@ -6,18 +6,20 @@
 
 
 ### How will progress toward goals be measured?
-1. Site traffic analytics
+1. Use of dashboard in discussions about San Jose economy (Committee and Council meetings, public meetings, etc)
 2. Reduction in number of individual data requests to OED staff
-3. Use of dashboard in discussions about San Jose economy (Committee and Council meetings, public meetings, etc)
+3. Site traffic analytics
 
 ### What is the 10 second test?  
-(e.g. in 10 seconds a user should be able to identify that Unemployment is below 5%)
+In 10 seconds a user should be able to get a sense of whether the SJ economy is growing, shrinking, or staying the same. 
+
+In 30 seconds a user should be able to find a specific statistic that he/she is looking for (or determine that it is not listed on the page). E.g. number of jobs in San Jose. 
 
 ### Does this replace/supplement an existing site?  If so, what are key improvements that are being sought?
 No
 
 ### Does this map to an existing city initiative?
-???
+Yes, ongoing data services provided by Office of Economic Development staff. 
 
 ### Target audience
 * San Jose elected officials, policy makers and other local government staff
@@ -61,7 +63,7 @@ No
 ### Data Sources
 |Data  | Description |Link |Rough size|Update frequency|Access (API, manual)|
 | ------------- | ------------- |-----|----|----|----|
-|  | |||||
+| Unemployment Rate | Percent of San Jose's residents that are in the labor force but are not employed |||Monthly||
 
 
 ### Integrations
