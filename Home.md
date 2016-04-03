@@ -61,9 +61,9 @@ Yes, ongoing data services provided by Office of Economic Development staff.
 [San Jose Office of Economic Development](http://sjeconomy.com/) - Current San Jose site done in wordpress
 
 ### Data Sources
-|Data  | Description |Link |Rough size|Update frequency|Access (API, manual)|
-| ------------- | ------------- |-----|----|----|----|
-| Unemployment Rate | Percent of San Jose's residents that are in the labor force but are not employed |||Monthly||
+|Category | Data  | Description |Link |Rough size|Update frequency|Access (API, manual)|
+| -------|------------- | ------------- |-----|----|----|----|
+| Jobs | Unemployment Rate | Percent of San Jose's residents that are in the labor force but are not employed |||Monthly||
 
 
 ### Integrations
