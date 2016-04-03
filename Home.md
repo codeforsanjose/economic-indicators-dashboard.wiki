@@ -61,15 +61,22 @@ Yes, ongoing data services provided by Office of Economic Development staff.
 [San Jose Office of Economic Development](http://sjeconomy.com/) - Current San Jose site done in wordpress
 
 ### Data Sources
-|Category | Data  | Description |Link |Update frequency|Time Lag|Access (API, manual)|
-| -------|------------- | ------------- |-----|----|----|----|
-| Jobs | Unemployment Rate | Percent of San Jose's residents that are in the labor force but are not employed |TBD|Monthly|1-2 Months|TBD|
-| Jobs | Number of Jobs | Number of jobs in the City of San Jose | TBD | Every 3 mo | 9 months | Manual |
-| Jobs | Number of Tech Jobs | Number of jobs in industries classified as "tech" | TBD | Every 3 mo | 9 months | Manual | 
+Each indicator should be compared to value from prior year.  
+
+|Category | Name  | Description |Link |Update frequency|Time Lag|Show Historical Detail?|
+| -------|------------- | ------------- |-----|----|----|----|---| 
+| Jobs | Unemployment Rate | % of SJ residents in the labor force but not employed |TBD|Monthly|1-2 Months|TBD|Yes|
+| Jobs | Number of Jobs | Number of jobs in the City of San Jose | TBD | Every 3 months | 9 months | Manual |Yes|
+| Jobs | Number of Tech Jobs | Number of jobs in industries classified as "tech" | TBD | Every 3 months | 9 months |Yes| Manual | 
 | Real Estate | Citywide Office Vacancy |
 | Real Estate | Citywide R&D Vacancy |
-| Real Estate | Commercial construction |
+| Real Estate | Citywide Industrial Vacancy |
+| Talent | Labor Force | # SJ residents employed or available for work | TBD | Monthly | 1-2 months | TBD |Yes|
+| Talent | 
 
+Data wishlist for future versions
+* Sq.ft. and value of commercial construction within the City to date (Requires data from Planning dept)
+* Net number of businesses over 10 employees in the City? (Requires data from Finance dept)
 
 ### Integrations
 (List any existing city or external systems that should be integrated with this site.)
