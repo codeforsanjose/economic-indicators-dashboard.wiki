@@ -1,2 +1,2 @@
-# Welcome to the economic-indicators-dashboard wiki!
+### Welcome to the economic-indicators-dashboard wiki!
 
